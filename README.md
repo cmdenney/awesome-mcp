@@ -81,6 +81,7 @@
 - [Search1API](https://github.com/fatwang2/search1api-mcp) - <img src="./images/languages/typescript.svg" > Unified API for search, crawling, and sitemaps by Search1 API
 - [Stripe Agent Toolkit (Python)](https://github.com/stripe/agent-toolkit/tree/main/python) - <img src="./images/languages/python.svg" > Interact with the Stripe API
 - [Stripe Agent Toolkit (TS)](https://github.com/stripe/agent-toolkit/tree/main/typescript) - <img src="./images/languages/typescript.svg" > Interact with the Stripe API
+- [LogicNodes x402 MCP Bridge](https://github.com/cmdenney/logicnodes-mcp-bridge) - <img src="./images/languages/javascript.svg" > 365+ pay-per-call microservices for AI agents — live crypto/DeFi data, x402 micropayments on Base, Arc, Arbitrum, Optimism, Polygon, Solana. Pay USDC per call, no signup.
 - [Docker](https://github.com/ckreiling/mcp-server-docker) - <img src="./images/languages/python.svg" > Manage containers, images, volumes, and networks
 - [Kubernetes](https://github.com/Flux159/mcp-server-kubernetes) - <img src="./images/languages/typescript.svg" > Manage pods, deployments, and services
 - [Linear](https://github.com/jerhadf/linear-mcp-server) - <img src="./images/languages/typescript.svg" > Project management and issue tracking
